@@ -35,5 +35,4 @@ INSERT INTO questions (question, hint, difficulty) VALUES
 ('Write a program that implements a basic version of the "Chess" game.','Use a 2D array to represent the chessboard and implement logic for piece movement, capturing, and check/checkmate conditions.', 'ADVANCED'),
 ('Write a program that implements a simple version of the "Go" game.','Use a 2D array to represent the game board and implement logic for stone placement, capturing, and win conditions.', 'ADVANCED'),
 ('Write a program that implements a basic version of the "Reversi" (Othello) game.','Use a 2D array to represent the game board and implement logic for piece placement, flipping opponent pieces, and win conditions.', 'ADVANCED'),
-('Write a program that implements a simple version of the "Battleship" game.','Use two 2D arrays to represent each player's board and implement logic for ship placement, user input, and win conditions.', 'ADVANCED'),
-('Write a program that implements a basic version of the "Checkers" (Draughts) game.','Use a 2D array to represent the game board and implement logic for piece movement, capturing, and win conditions.', 'ADVANCED');
+('Write a program that implements a simple version of the "Battleship" game.','Use two 2D arrays to represent the game boards for each player and implement logic for ship placement, user input, and win conditions.', 'ADVANCED');

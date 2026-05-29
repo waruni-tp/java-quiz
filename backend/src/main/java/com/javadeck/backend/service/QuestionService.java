@@ -4,6 +4,7 @@ import com.javadeck.backend.entity.Question;
 import com.javadeck.backend.repository.QuestionRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.Collections;
 import java.util.List;
 
 @Service
@@ -15,7 +16,9 @@ public class QuestionService {
     }
 
     public List<Question> getQuestionsByDifficulty(Question.Difficulty difficulty){
-        return questionRepository.findByDifficulty(difficulty);
+        List<Question> questions = questionRepository.findByDifficulty(difficulty);
+        Collections.shuffle(questions);
+        return questions;
     }
 
     //for testing
