@@ -1,4 +1,4 @@
-# Quiz App
+# Java Quiz 
 A simple Java-based quiz application that provides random java questions based on difficulty levels.
 
 ## Features
